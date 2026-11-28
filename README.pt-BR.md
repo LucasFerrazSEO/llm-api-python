@@ -1,4 +1,4 @@
-[English](README.md) · **Português (Brasil)**
+[English](README.md) · **Português (Brasil)** · [Español](README.es.md)
 
 # llm-api-python
 
@@ -24,6 +24,8 @@ chave da API e rodar, sem instalar nada.
 - [Testes](#testes)
 - [Perguntas frequentes](#perguntas-frequentes)
 - [Limitações](#limitações)
+- [Saiba mais](#saiba-mais)
+- [Repositórios relacionados](#repositórios-relacionados)
 - [Contribuir](#contribuir)
 - [Autor](#autor)
 - [Licença](#licença)
@@ -230,6 +232,24 @@ arquivo antes de importar. Os testes offline comprovam o tratamento de
 requisição e resposta contra um servidor falso que segue o formato
 documentado de cada API; eles não substituem uma chamada real com a sua
 chave.
+
+## Saiba mais
+
+Estas páginas explicam o assunto com mais profundidade.
+
+- [O que é LLM?](https://lucasferrazseo.com/glossario/llm/) (verbete do glossário da Lucas Ferraz SEO): o que é o modelo de linguagem do ChatGPT, do Gemini e do Claude, como é treinado e os riscos.
+- [O que é prompt de sistema (system prompt)?](https://lucasferrazseo.com/glossario/prompt-de-sistema/) (verbete do glossário da Lucas Ferraz SEO): o que é o prompt de sistema e a diferença para o prompt do usuário, como na opção --system.
+- [Quanto as IAs discordam entre si em três estudos meus](https://lucasferraz.com/blog/quanto-as-ias-discordam-entre-si/) (artigo no lucasferraz.com): três estudos de 2026 mostrando cada IA citando fontes e empresas diferentes para a mesma pergunta.
+
+## Repositórios relacionados
+
+Outros repositórios de código aberto do mesmo autor:
+
+- [geo-measurement-protocol](https://github.com/LucasFerrazSEO/geo-measurement-protocol): Protocolo aberto e reproduzível para medir citação e recomendação de marca nas superfícies de busca com IA.
+- [citation-round-logger](https://github.com/LucasFerrazSEO/citation-round-logger): CLI que registra rodadas de citação em IA e calcula o share of voice por marca.
+- [page-to-ai-markdown](https://github.com/LucasFerrazSEO/page-to-ai-markdown): CLI que transforma uma URL no markdown limpo que um crawler de IA lê sem JavaScript.
+- [ai-prose-patterns-pt](https://github.com/LucasFerrazSEO/ai-prose-patterns-pt): CLI que aponta seis construções estruturais comuns em texto em português gerado por máquina.
+- [awesome-generative-engine-optimization](https://github.com/LucasFerrazSEO/awesome-generative-engine-optimization): Lista curada e conferida de fontes primárias sobre Generative Engine Optimization.
 
 ## Contribuir
 

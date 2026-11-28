@@ -1,4 +1,4 @@
-**English** · [Português (Brasil)](README.pt-BR.md)
+**English** · [Português (Brasil)](README.pt-BR.md) · [Español](README.es.md)
 
 # llm-api-python
 
@@ -24,6 +24,8 @@ API key and run it, with nothing to install.
 - [Tests](#tests)
 - [FAQ](#faq)
 - [Limitations](#limitations)
+- [Learn more](#learn-more)
+- [Related repositories](#related-repositories)
 - [Contributing](#contributing)
 - [Author](#author)
 - [License](#license)
@@ -226,6 +228,24 @@ package in the same folder, rename the file before importing it. The
 offline tests prove the request and response handling against a fake
 server that follows each documented format; they do not replace a real
 call with your own key.
+
+## Learn more
+
+These pages explain the subject in more depth. They are written in Brazilian Portuguese.
+
+- [O que é LLM?](https://lucasferrazseo.com/glossario/llm/) (glossary entry, Lucas Ferraz SEO): what the language model behind ChatGPT, Gemini and Claude is, how it is trained and its risks.
+- [O que é prompt de sistema (system prompt)?](https://lucasferrazseo.com/glossario/prompt-de-sistema/) (glossary entry, Lucas Ferraz SEO): what a system prompt is and how it differs from the user prompt, as in the --system option.
+- [Quanto as IAs discordam entre si em três estudos meus](https://lucasferraz.com/blog/quanto-as-ias-discordam-entre-si/) (article on lucasferraz.com): three 2026 studies showing each AI citing different sources and companies for the same question.
+
+## Related repositories
+
+Other open source repositories by the same author:
+
+- [geo-measurement-protocol](https://github.com/LucasFerrazSEO/geo-measurement-protocol): Open, reproducible protocol to measure brand citation and recommendation across AI search surfaces.
+- [citation-round-logger](https://github.com/LucasFerrazSEO/citation-round-logger): CLI that logs AI citation rounds and calculates share of voice per brand.
+- [page-to-ai-markdown](https://github.com/LucasFerrazSEO/page-to-ai-markdown): CLI that turns a URL into the clean markdown an AI crawler reads without JavaScript.
+- [ai-prose-patterns-pt](https://github.com/LucasFerrazSEO/ai-prose-patterns-pt): CLI that flags six structural constructions common in machine-generated Brazilian Portuguese prose.
+- [awesome-generative-engine-optimization](https://github.com/LucasFerrazSEO/awesome-generative-engine-optimization): Curated, verified list of primary sources on Generative Engine Optimization.
 
 ## Contributing
 
