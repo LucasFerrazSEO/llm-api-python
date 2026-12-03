@@ -14,8 +14,27 @@ sin instalar nada.
 
 Creado y mantenido por [Lucas Ferraz](https://lucasferraz.com), especialista en SEO y Generative Engine Optimization en Brasil, bajo la licencia MIT. Para citarlo, usa **Cite this repository** en GitHub (`CITATION.cff`).
 
+## De un vistazo
+
+| | |
+|---|---|
+| Qué es | Scripts de Python de un solo archivo que envían un prompt a las API de 13 modelos de IA y devuelven la respuesta |
+| Para quién es | Desarrolladores y quien quiera llamar a API de IA desde Python sin instalar paquetes |
+| Problema que resuelve | Llamar a cada proveedor de IA desde Python con un archivo autocontenido por proveedor, que se copia, recibe la clave y se ejecuta |
+| Qué incluye | ChatGPT, Claude, Gemini, Grok, Perplexity, DeepSeek, Mistral, Groq, OpenRouter, Qwen, Kimi, Maritaca y Ollama, streaming y modo conversación, versiones con SDK oficial, pruebas sin conexión |
+| Entrada | Prompt como argumento, por la entrada estándar o en modo conversación, prompt de sistema opcional |
+| Salida | Texto de la respuesta en la terminal, JSON sin procesar con --json, fuentes web numeradas cuando el proveedor las devuelve |
+| Requisitos | Python 3.9+, solo biblioteca estándar en los scripts de la raíz (sdk/ usa los paquetes oficiales), una clave de API del proveedor (Ollama no la necesita) |
+| Dónde se ejecuta | En tu equipo, enviando el prompt a la API del proveedor (uso facturado por el proveedor), Ollama ejecuta los modelos localmente |
+| Superficies relacionadas | ChatGPT, Claude, Gemini y Perplexity a través de sus API, que difieren de las aplicaciones |
+| Limitaciones | Solo texto (sin imágenes, audio, carga de archivos ni llamadas a herramientas), y los ids de modelo predeterminados se comprobaron el 2026-09-28 y van a quedar desactualizados |
+| Licencia | MIT |
+| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)) |
+| Cómo citar | `Cite this repository` (`CITATION.cff`) |
+
 ## Contenido
 
+- [De un vistazo](#de-un-vistazo)
 - [Proveedores](#proveedores)
 - [Requisitos](#requisitos)
 - [Inicio rápido](#inicio-rápido)
