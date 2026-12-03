@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it as below."
+type: software
+title: "llm-api-python"
+abstract: "Python scripts for 13 LLM APIs: send a prompt and get the reply from ChatGPT, Claude, Gemini, Grok, Perplexity, DeepSeek, Mistral, Groq, OpenRouter, Qwen, Kimi, Maritaca and Ollama. One file each, no dependencies."
+authors:
+  - family-names: Ferraz
+    given-names: Lucas
+    orcid: "https://orcid.org/0009-0004-1265-7226"
+    website: "https://lucasferraz.com"
+license: MIT
+repository-code: "https://github.com/LucasFerrazSEO/llm-api-python"
+url: "https://lucasferrazseo.com/glossario/llm/"
+keywords:
+  - ai-api
+  - api-client
+  - chatgpt-api
+  - claude-api
+  - deepseek
+  - gemini-api
+  - grok-api
+  - groq
+  - kimi
+  - llm
+  - maritaca-ai
+  - mistral
+  - no-dependencies
+  - ollama
+  - openai-api
+  - openrouter
+  - perplexity-api
+  - python
+  - python-examples
+  - qwen

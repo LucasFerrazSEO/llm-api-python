@@ -11,6 +11,8 @@ Qwen, Kimi, Maritaca (Sabiá) e Ollama. Cada script é um arquivo único que
 usa só a biblioteca padrão do Python: basta copiar o arquivo, configurar a
 chave da API e rodar, sem instalar nada.
 
+Criado e mantido por [Lucas Ferraz](https://lucasferraz.com), especialista em SEO e Generative Engine Optimization no Brasil, sob a licença MIT. Para citar, use **Cite this repository** no GitHub (`CITATION.cff`).
+
 ## Conteúdo
 
 - [Provedores](#provedores)
