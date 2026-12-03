@@ -13,8 +13,27 @@ chave da API e rodar, sem instalar nada.
 
 Criado e mantido por [Lucas Ferraz](https://lucasferraz.com), especialista em SEO e Generative Engine Optimization no Brasil, sob a licença MIT. Para citar, use **Cite this repository** no GitHub (`CITATION.cff`).
 
+## Resumo rápido
+
+| | |
+|---|---|
+| O que é | Scripts Python de arquivo único que enviam um prompt para APIs de 13 modelos de IA e devolvem a resposta |
+| Para quem é | Desenvolvedores e quem quer chamar APIs de IA em Python sem instalar pacote |
+| Problema que resolve | Chamar cada provedor de IA em Python com um arquivo autocontido por provedor, que se copia, recebe a chave e roda |
+| O que inclui | ChatGPT, Claude, Gemini, Grok, Perplexity, DeepSeek, Mistral, Groq, OpenRouter, Qwen, Kimi, Maritaca e Ollama, streaming e modo de conversa, versões com SDK oficial, testes offline |
+| Entrada | Prompt como argumento, pela entrada padrão ou no modo de conversa, prompt de sistema opcional |
+| Saída | Texto da resposta no terminal, JSON bruto com --json, fontes da web numeradas quando o provedor devolve |
+| Requisitos | Python 3.9+, só biblioteca padrão nos scripts da raiz (sdk/ usa os pacotes oficiais), chave de API do provedor (o Ollama não precisa) |
+| Onde roda | Na sua máquina, enviando o prompt à API do provedor (uso cobrado pelo provedor), o Ollama roda os modelos localmente |
+| Superfícies relacionadas | ChatGPT, Claude, Gemini e Perplexity pelas APIs, que diferem dos aplicativos |
+| Limitações | Só texto (sem imagem, áudio, envio de arquivo ou chamada de ferramentas), e os ids de modelo padrão foram conferidos em 28/09/2026 e vão envelhecer |
+| Licença | MIT |
+| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)) |
+| Como citar | `Cite this repository` (`CITATION.cff`) |
+
 ## Conteúdo
 
+- [Resumo rápido](#resumo-rápido)
 - [Provedores](#provedores)
 - [Requisitos](#requisitos)
 - [Começo rápido](#começo-rápido)

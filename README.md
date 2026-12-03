@@ -13,8 +13,27 @@ API key and run it, with nothing to install.
 
 Created and maintained by [Lucas Ferraz](https://lucasferraz.com), SEO and Generative Engine Optimization specialist in Brazil, under the MIT license. To cite it, use **Cite this repository** on GitHub (`CITATION.cff`).
 
+## At a glance
+
+| | |
+|---|---|
+| What it is | Single-file Python scripts that send a prompt to 13 AI model APIs and return the reply |
+| Who it is for | Developers and anyone who wants to call AI APIs from Python without installing packages |
+| Problem it solves | Calling each AI provider from Python with one self-contained file per provider, copied, configured with a key and run |
+| What it includes | ChatGPT, Claude, Gemini, Grok, Perplexity, DeepSeek, Mistral, Groq, OpenRouter, Qwen, Kimi, Maritaca and Ollama, streaming and chat mode, official SDK versions, offline tests |
+| Input | Prompt as an argument, from standard input or in chat mode, optional system prompt |
+| Output | Reply text in the terminal, raw JSON with --json, numbered web sources when the provider returns them |
+| Requirements | Python 3.9+, standard library only in the root scripts (sdk/ uses the official packages), an API key from the provider (Ollama needs none) |
+| Runs on | Your machine, sending the prompt to the provider API (usage billed by the provider), Ollama runs models locally |
+| Related surfaces | ChatGPT, Claude, Gemini and Perplexity through their APIs, which differ from the consumer apps |
+| Limitations | Text only (no images, audio, file uploads or tool calling), and the default model ids were checked on 2026-09-28 and will age |
+| License | MIT |
+| Author | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)) |
+| How to cite | `Cite this repository` (`CITATION.cff`) |
+
 ## Contents
 
+- [At a glance](#at-a-glance)
 - [Providers](#providers)
 - [Requirements](#requirements)
 - [Quick start](#quick-start)
