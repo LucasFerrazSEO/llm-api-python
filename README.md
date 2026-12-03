@@ -11,6 +11,8 @@ Qwen, Kimi, Maritaca (Sabiá) and Ollama. Each script is a single file that
 uses only the Python standard library, so you can copy one file, set the
 API key and run it, with nothing to install.
 
+Created and maintained by [Lucas Ferraz](https://lucasferraz.com), SEO and Generative Engine Optimization specialist in Brazil, under the MIT license. To cite it, use **Cite this repository** on GitHub (`CITATION.cff`).
+
 ## Contents
 
 - [Providers](#providers)

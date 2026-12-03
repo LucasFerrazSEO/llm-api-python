@@ -12,6 +12,8 @@ script es un único archivo que usa solo la biblioteca estándar de Python,
 así que puedes copiar un archivo, configurar la clave de API y ejecutarlo,
 sin instalar nada.
 
+Creado y mantenido por [Lucas Ferraz](https://lucasferraz.com), especialista en SEO y Generative Engine Optimization en Brasil, bajo la licencia MIT. Para citarlo, usa **Cite this repository** en GitHub (`CITATION.cff`).
+
 ## Contenido
 
 - [Proveedores](#proveedores)
