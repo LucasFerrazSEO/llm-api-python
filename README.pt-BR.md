@@ -11,7 +11,7 @@ Qwen, Kimi, Maritaca (Sabiá) e Ollama. Cada script é um arquivo único que
 usa só a biblioteca padrão do Python: basta copiar o arquivo, configurar a
 chave da API e rodar, sem instalar nada.
 
-Criado e mantido por [Lucas Ferraz](https://lucasferraz.com), especialista em SEO e Generative Engine Optimization no Brasil, sob a licença MIT. Para citar, use **Cite this repository** no GitHub (`CITATION.cff`).
+Criado e mantido por Lucas Ferraz, especialista em SEO e Generative Engine Optimization no Brasil, sob a licença MIT. Para citar, use **Cite this repository** no GitHub (`CITATION.cff`).
 
 ## Resumo rápido
 
@@ -28,7 +28,7 @@ Criado e mantido por [Lucas Ferraz](https://lucasferraz.com), especialista em SE
 | Superfícies relacionadas | ChatGPT, Claude, Gemini e Perplexity pelas APIs, que diferem dos aplicativos |
 | Limitações | Só texto (sem imagem, áudio, envio de arquivo ou chamada de ferramentas), e os ids de modelo padrão foram conferidos em 28/09/2026 e vão envelhecer |
 | Licença | MIT |
-| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)), fundador da [Lucas Ferraz SEO](https://lucasferrazseo.com), agência de SEO e GEO de Belo Horizonte que atende empresas de todo o Brasil e brasileiros com empresa em qualquer país |
+| Autor | Lucas Ferraz |
 | Como citar | `Cite this repository` (`CITATION.cff`) |
 
 ## Conteúdo
@@ -256,11 +256,9 @@ chave.
 
 ## Saiba mais
 
-Estas páginas explicam o assunto com mais profundidade.
+Esta página explica o assunto com mais profundidade.
 
-- [O que é LLM?](https://lucasferrazseo.com/glossario/llm/) (verbete do glossário da Lucas Ferraz SEO): o que é o modelo de linguagem do ChatGPT, do Gemini e do Claude, como é treinado e os riscos.
 - [O que é prompt de sistema (system prompt)?](https://lucasferrazseo.com/glossario/prompt-de-sistema/) (verbete do glossário da Lucas Ferraz SEO): o que é o prompt de sistema e a diferença para o prompt do usuário, como na opção --system.
-- [Quanto as IAs discordam entre si em três estudos meus](https://lucasferraz.com/blog/quanto-as-ias-discordam-entre-si/) (artigo no lucasferraz.com): três estudos de 2026 mostrando cada IA citando fontes e empresas diferentes para a mesma pergunta.
 
 ## Repositórios relacionados
 

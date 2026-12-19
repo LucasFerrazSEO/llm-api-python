@@ -11,7 +11,7 @@ Qwen, Kimi, Maritaca (Sabiá) and Ollama. Each script is a single file that
 uses only the Python standard library, so you can copy one file, set the
 API key and run it, with nothing to install.
 
-Created and maintained by [Lucas Ferraz](https://lucasferraz.com), SEO and Generative Engine Optimization specialist in Brazil, under the MIT license. To cite it, use **Cite this repository** on GitHub (`CITATION.cff`).
+Created and maintained by Lucas Ferraz, SEO and Generative Engine Optimization specialist in Brazil, under the MIT license. To cite it, use **Cite this repository** on GitHub (`CITATION.cff`).
 
 ## At a glance
 
@@ -28,7 +28,7 @@ Created and maintained by [Lucas Ferraz](https://lucasferraz.com), SEO and Gener
 | Related surfaces | ChatGPT, Claude, Gemini and Perplexity through their APIs, which differ from the consumer apps |
 | Limitations | Text only (no images, audio, file uploads or tool calling), and the default model ids were checked on 2026-09-28 and will age |
 | License | MIT |
-| Author | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)), founder of [Lucas Ferraz SEO](https://lucasferrazseo.com), an SEO and GEO agency based in Belo Horizonte, Brazil, that serves companies across Brazil and Brazilians with a business in any country |
+| Author | Lucas Ferraz |
 | How to cite | `Cite this repository` (`CITATION.cff`) |
 
 ## Contents
@@ -252,11 +252,9 @@ call with your own key.
 
 ## Learn more
 
-These pages explain the subject in more depth. They are written in Brazilian Portuguese.
+This page explains the subject in more depth. It is written in Brazilian Portuguese.
 
-- [O que é LLM?](https://lucasferrazseo.com/glossario/llm/) (glossary entry, Lucas Ferraz SEO): what the language model behind ChatGPT, Gemini and Claude is, how it is trained and its risks.
 - [O que é prompt de sistema (system prompt)?](https://lucasferrazseo.com/glossario/prompt-de-sistema/) (glossary entry, Lucas Ferraz SEO): what a system prompt is and how it differs from the user prompt, as in the --system option.
-- [Quanto as IAs discordam entre si em três estudos meus](https://lucasferraz.com/blog/quanto-as-ias-discordam-entre-si/) (article on lucasferraz.com): three 2026 studies showing each AI citing different sources and companies for the same question.
 
 ## Related repositories
 

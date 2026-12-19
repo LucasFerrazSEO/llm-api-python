@@ -12,7 +12,7 @@ script es un único archivo que usa solo la biblioteca estándar de Python,
 así que puedes copiar un archivo, configurar la clave de API y ejecutarlo,
 sin instalar nada.
 
-Creado y mantenido por [Lucas Ferraz](https://lucasferraz.com), especialista en SEO y Generative Engine Optimization en Brasil, bajo la licencia MIT. Para citarlo, usa **Cite this repository** en GitHub (`CITATION.cff`).
+Creado y mantenido por Lucas Ferraz, especialista en SEO y Generative Engine Optimization en Brasil, bajo la licencia MIT. Para citarlo, usa **Cite this repository** en GitHub (`CITATION.cff`).
 
 ## De un vistazo
 
@@ -29,7 +29,7 @@ Creado y mantenido por [Lucas Ferraz](https://lucasferraz.com), especialista en 
 | Superficies relacionadas | ChatGPT, Claude, Gemini y Perplexity a través de sus API, que difieren de las aplicaciones |
 | Limitaciones | Solo texto (sin imágenes, audio, carga de archivos ni llamadas a herramientas), y los ids de modelo predeterminados se comprobaron el 2026-09-28 y van a quedar desactualizados |
 | Licencia | MIT |
-| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)), fundador de [Lucas Ferraz SEO](https://lucasferrazseo.com), agencia de SEO y GEO con sede en Belo Horizonte, Brasil, que atiende a empresas de todo Brasil y a brasileños con empresa en cualquier país |
+| Autor | Lucas Ferraz |
 | Cómo citar | `Cite this repository` (`CITATION.cff`) |
 
 ## Contenido
@@ -258,11 +258,9 @@ real con tu propia clave.
 
 ## Más información
 
-Estas páginas explican el tema con más detalle. Están escritas en portugués de Brasil.
+Esta página explica el tema con más detalle. Está escrita en portugués de Brasil.
 
-- [O que é LLM?](https://lucasferrazseo.com/glossario/llm/) (entrada del glosario de Lucas Ferraz SEO): qué es el modelo de lenguaje detrás de ChatGPT, Gemini y Claude, cómo se entrena y sus riesgos.
 - [O que é prompt de sistema (system prompt)?](https://lucasferrazseo.com/glossario/prompt-de-sistema/) (entrada del glosario de Lucas Ferraz SEO): qué es el prompt de sistema y en qué se diferencia del prompt del usuario, como en la opción --system.
-- [Quanto as IAs discordam entre si em três estudos meus](https://lucasferraz.com/blog/quanto-as-ias-discordam-entre-si/) (artículo en lucasferraz.com): tres estudios de 2026 que muestran a cada IA citando fuentes y empresas distintas para la misma pregunta.
 
 ## Repositorios relacionados
 
